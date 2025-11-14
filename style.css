@@ -1,0 +1,188 @@
+
+.big-shoulders {
+  font-family: "Big Shoulders", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.story-script-regular {
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pt-serif-regular {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* ##################################################################### */
+
+.top-container{
+    background-color: #ECF4E8;
+    height: 100vh;
+    width: 100%;
+    
+    
+}
+.intro-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    font-family: "Story Script", sans-serif;
+    font-size: 50px;
+    
+
+}
+.intro-subtext{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    font-family: "Big Shoulders", sans-serif;
+    
+}
+
+
+.intro-pic{
+    display: flex;
+    position: absolute;
+    width: 100%;
+    height: 80%;
+    margin-top: 100px;
+}
+
+
+/* ######################################################## */
+
+
+
+.middle-container{
+    height: 100vh;
+    background-color: #ECF4E8;
+    width: 100%;
+    
+}
+
+.profile-pic{
+    height: 220px;
+    width: 180px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+   
+}
+
+
+.middle-container-intro1{
+    display: block;
+    position: absolute;
+    text-align: center;
+    padding-top: 100px;
+    padding-left: 47%;
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 50px;
+    
+}
+.middle-container-intro2{
+    display: block;
+    text-align: center;
+    padding-top: 300px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 30px;
+}
+
+/* ######################################################### */
+
+
+
+
+.third-container{
+   background-color: hsl(92, 100%, 97%);
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    
+}
+.skills-background{
+    height: 80vh;
+    width: 100%;
+    padding: 0%;
+    margin-top: 0%;
+    position: absolute;
+    object-fit: cover;
+    
+    
+}
+
+.my-skills-text{
+    display: flex;
+    justify-content: center;
+    padding-top: 70px;
+    font-size: 50px;
+    font-family: "Big Shoulders", sans-serif;
+
+    
+
+}
+
+
+.about-me {
+  display: flex;
+  position: relative;
+  margin: 0%;
+  padding-top: 100px;
+
+}
+
+.about-me-robot, .about-me-woman{
+    display: flex;
+    align-items: center;
+    
+}
+
+/* #################################################################### */
+
+.fourth-container{
+    background-color: #f8fff1;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    
+    
+
+}
+.get-in-touch-pic{
+    height: 100vh;
+    
+     
+}
+.get-in-touch{
+    font-family: "Story Script", sans-serif;
+    display: flex;
+    position: absolute; 
+    margin-left: 50%;
+    margin-bottom: 20%;
+    font-size: 50px;
+    
+
+}
+
+.final-message{
+    position: absolute;
+    display: flex;
+    margin-left: 40%;
+    margin-top: 20%;
+    font-family: "Big Shoulders", sans-serif;
+}
